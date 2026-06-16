@@ -42,6 +42,10 @@ const gtPressura = localFont({
 export const metadata = {
   title: "Mankind Research Labs Sandton",
   description: "Redefining Intelligence. Advancing Research. Translating Innovation.",
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/apple-icon.png",
+  },
 };
 
 export default function RootLayout({
